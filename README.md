@@ -11,8 +11,7 @@ This repository contains the replication package for the analysis of investigati
 
 
  # Instructions
-To access and utilize the script, open the "data.csv" file, which contains the code for my project. To access the dataset, open the "Heinze-final_project.R" file.
-2. **Heinze-final_project.R**: The R script used to import the dataset, inspect structure, calculate descriptive statistics (mean, sd, min, max), estimate the linear regression model, and generate the scatterplot.
+To access and utilize the script, open the "data.csv" file, which contains the code for my project. To access the dataset, open the "Heinze-final_project.R" file. The R script used to import the dataset, inspect structure, calculate descriptive statistics (mean, sd, min, max), estimate the linear regression model, and generate the scatterplot.
 
 # Data 
 The data collected for this project consists of 74 NBA players from the Eastern Conference during the 2025-2026 NBA season into one dataset "data.csv". Because NBA teams manage playing time differently across young developing players, prime-age starters, and older veterans, the main goal of this analysis was to determine whether a player's age is statistically related to their average minutes played per game. While the dataset also records supplementary demographic, physical, contractual, and box-score variables—such as team, position, height, weight, years of experience, points per game, rebounds per game, and shooting percentages—this study focuses specifically on player age and minutes per game to evaluate whether age predicts playing time.

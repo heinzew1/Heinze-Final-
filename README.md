@@ -1,6 +1,6 @@
-I am researching the difference beteen Age and Playing time with players in the NBA from the 25-26 season.
-# STA-215 Final Project: NBA Player Age vs. Minutes Per Game (MPG) Analysis
 
+# STA-215 Final Project: NBA Player Age vs. Minutes Per Game (MPG) Analysis
+This study investigates the relationship between player age and playing time among NBA players during the 2025–26 season to determine whether age significantly affects average minutes played per game.
 **Author:** Heinze (`heinzew1`)  
 **Course:** STA-145  
 **Repository:** [heinzew1/Heinze-Final-](https://github.com/heinzew1/Heinze-Final-)  

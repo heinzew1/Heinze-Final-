@@ -15,18 +15,18 @@ min(data$age)
 max(data$age)
 
 # Average minutes per game
-mean(data$mpg)
-sd(data$mpg)
-min(data$mpg)
-max(data$mpg)
+mean(data$minutes_played)
+sd(data$minutes_played)
+min(data$minutes_played)
+max(data$minutes_played)
 
 # linear regression test
-linear_relationship <- lm(mpg ~ age, data = data)
+linear_relationship <- lm(minutes_played ~ age, data = data)
 summary(linear_relationship)
 
 # scatter plot
-linear_plot <- plot(data$age, data$mpg,
-                    main = "Relationship Between Age and MPG",
+linear_plot <- plot(data$age, data$minutes_played,
+                    main = "Relationship Between Age and minutes_played",
                     xlab = "Age",
                     ylab = "Minutes Per Game",
                     pch = 19)

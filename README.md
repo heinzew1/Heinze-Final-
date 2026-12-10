@@ -1,4 +1,4 @@
-## STA-145 Final Project: NBA Player Age vs. Minutes Per Game (MPG) Analysis
+## STA-145 Final Project: NBA Player Age vs. Minutes Played) Analysis
 
 ## This study investigates the relationship between player age and playing time among NBA players during the 2025–26 season to determine whether age significantly affects average minutes played.
 

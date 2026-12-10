@@ -8,7 +8,6 @@ This study investigates the relationship between player age and playing time amo
 
 **Professor Kline**
 
-**Repository:** [heinzew1/Heinze-Final-](https://github.com/heinzew1/Heinze-Final-)  
 
 
  # Instructions
